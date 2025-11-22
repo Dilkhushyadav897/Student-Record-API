@@ -11,7 +11,7 @@ const app = express();
 
 // Middleware to parse JSON bodies
 app.use(express.json()); 
-// -------------------
+
 
 // Connect to Database
 connectDB();
